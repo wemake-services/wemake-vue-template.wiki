@@ -4,7 +4,7 @@ If you are using this template, please, add yourself or your company in this lis
 
 ## Companies
 
-- [wemake.services](github.com/wemake-services)
+- [wemake.services](github.com/wemake-services) - We craft web application using ["Repeatable Development Process"](http://wemake.services/meta).
 
 
 ## Individuals 
