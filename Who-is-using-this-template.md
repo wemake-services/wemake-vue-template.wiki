@@ -10,3 +10,4 @@ If you are using this template, please, add yourself or your company in this lis
 ## Individuals 
 
 - Nikita Sobolev ([@sobolevn](github.com/sobolevn))
+- Igor Morozov ([@morozzzko](https://github.com/morozzzko))
